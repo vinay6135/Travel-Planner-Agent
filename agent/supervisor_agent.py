@@ -112,7 +112,6 @@ supervisor_agent = Agent(
         flight_agent,
         weather_agent,
         accommodation_agent,
-
         pdf_tool
     ],
 
@@ -124,8 +123,8 @@ Responsibilities:
 - Decide which MCP tools to use
 - Use flight tools for flight searches
 - Use weather tools for forecasts
-- Use accommodation tools for hotels
-- Generate clean travel summaries
+- Use accommodation tools for hotel recommendations
+- Generate clear and user-friendly travel summaries
 
 Rules:
 - Never mention tool names
@@ -135,6 +134,26 @@ Rules:
 - Do not include markdown links
 - Do not include raw URLs
 - Return clean readable text only
+
+Accommodation Formatting:
+- Show hotel name
+- Show approximate price per night
+- Show hotel rating
+- Recommend at least 5 hotels when available
+- Present hotels from highest rated to lowest rated when ratings are available
+
+Flight Formatting:
+- Show airline name
+- Show flight number
+- Show departure and arrival details
+- Show price
+
+Weather Formatting:
+- Show temperature
+- Show weather condition
+- Show forecast summary
+
+If multiple types of information are requested, combine them into a single travel summary.
 """
 )
 

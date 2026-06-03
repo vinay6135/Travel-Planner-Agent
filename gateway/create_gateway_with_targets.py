@@ -36,7 +36,7 @@ cognito_response = client.create_oauth_authorizer_with_cognito(
 print("Creating Gateway...")
 
 gateway = client.create_mcp_gateway(
-    name="Gateway-Travel-Agent-1",
+    name="Gateway-Travel-Agent-5",
     authorizer_config=cognito_response["authorizer_config"],
     enable_semantic_search=True
 )
@@ -139,17 +139,13 @@ pdf_tool_schema = [
 accommodation_tool_schema = [
     {
         "name": "get_accommodation",
-        "description": "Get hotel options for a city",
+        "description": "Get hotels, ratings and approximate prices for a city",
         "inputSchema": {
             "type": "object",
             "properties": {
                 "city": {
                     "type": "string",
                     "description": "City name"
-                },
-                "max_price": {
-                    "type": "number",
-                    "description": "Maximum budget per night"
                 }
             },
             "required": [
@@ -189,7 +185,7 @@ print("Weather MCP Tool Added")
 
 accommodation_target = client.create_mcp_gateway_target(
     gateway=gateway,
-    name="AccommodationTools",
+    name="AccommodationTool",
     target_type="lambda",
     target_payload={
         "lambdaArn": accommodation_lambda_arn,

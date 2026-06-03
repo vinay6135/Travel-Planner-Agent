@@ -1,26 +1,26 @@
 {
-  "gateway_url": "https://gateway-travel-agent-1-bsag60a25n.gateway.bedrock-agentcore.us-east-1.amazonaws.com/mcp",
-  "gateway_id": "gateway-travel-agent-1-bsag60a25n",
+  "gateway_url": "https://gateway-travel-agent-5-ukeegw3syj.gateway.bedrock-agentcore.us-east-1.amazonaws.com/mcp",
+  "gateway_id": "gateway-travel-agent-5-ukeegw3syj",
   "cognito_info": {
     "authorizer_config": {
       "customJWTAuthorizer": {
         "allowedClients": [
-          "5ufddoi4515als62nmm4ishft5"
+          "7632epmb0rmshqvibt4sm34pk6"
         ],
-        "discoveryUrl": "https://cognito-idp.us-east-1.amazonaws.com/us-east-1_BMxsAACYb/.well-known/openid-configuration"
+        "discoveryUrl": "https://cognito-idp.us-east-1.amazonaws.com/us-east-1_fZPhuqiT5/.well-known/openid-configuration"
       }
     },
     "client_info": {
-      "client_id": "5ufddoi4515als62nmm4ishft5",
-      "client_secret": "u43e04esbas579j87pif536isbjuqfc9tdke8sppdfoedu947hr",
-      "user_pool_id": "us-east-1_BMxsAACYb",
-      "token_endpoint": "https://agentcore-7a162660.auth.us-east-1.amazoncognito.com/oauth2/token",
+      "client_id": "7632epmb0rmshqvibt4sm34pk6",
+      "client_secret": "atlarsq33dmre6g8vv96jn5cik6pujgkfrg7rcq53e5jq6fvovb",
+      "user_pool_id": "us-east-1_fZPhuqiT5",
+      "token_endpoint": "https://agentcore-e352661e.auth.us-east-1.amazoncognito.com/oauth2/token",
       "scope": "FlightAuthorizer/invoke",
-      "domain_prefix": "agentcore-7a162660"
+      "domain_prefix": "agentcore-e352661e"
     }
   },
-  "flight_target_id": "G4X5MYY3JP",
-  "weather_target_id": "NHE05AFYBN",
-  "accommodation_target_id": "W8OKAXAYPI",
-  "pdf_target_id": "OQBLEFIIZJ"
+  "flight_target_id": "ZKGPT1VJKH",
+  "weather_target_id": "VZGMZ2DHM0",
+  "accommodation_target_id": "G3CMKOXNRL",
+  "pdf_target_id": "EX743EGTGF"
 }
